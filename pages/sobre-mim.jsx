@@ -5,10 +5,9 @@ import { SettingsContext } from "@/context/SettingsContext";
 
 //Third's librarys
 import styled from "styled-components";
-import Image from "next/image";
-import ScrollAnimation from "react-animate-on-scroll";
 
 //Custom components
+import ScrollAnimation from "@/components/ScrollAnimation";
 import SocialNetworkRowStack from "@/components/SocialNetworkRowStack";
 
 const WrapperAboutMe = styled.div`
@@ -265,8 +264,8 @@ export default function SobreMim(props) {
 	const { language } = useContext(SettingsContext);
 	function downloadPDF() {
 		const link = document.createElement('a');
-		link.href = '/pdf/cv.pdf';
-		link.download = 'cv.pdf';
+		link.href = '/pdf/CV.pdf';
+		link.download = 'CV.pdf';
 		link.click();
 	  }
 	return (
@@ -278,7 +277,7 @@ export default function SobreMim(props) {
 							<GithubStatsCard>
 								<div className="background" />
 								<div className="img">
-									<img src="/img/user-photo.png" alt={language.aboutMePage.alt_dev_img} layout="fill" objectFit="cover" className="image-rounded" width={131} />
+									<img src="/img/user-photo.png" alt={language.aboutMePage.alt_dev_img} className="image-rounded" width={131} style={{ objectFit: "cover" }} />
 								</div>
 								<div className="content">
 									<h3 style={{marginTop:'60px'}}>Matias Rejas Guerra</h3>

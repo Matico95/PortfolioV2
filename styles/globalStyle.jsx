@@ -16,6 +16,13 @@ html, body, :root {
     overflow-x: hidden;
   }  
 
+  /* Desde Next 13 <Link> genera su propio <a>, así que sin este reset los
+     enlaces salen azules y subrayados por el estilo por defecto del navegador. */
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
   ::selection {
     background: ${(props) => props.theme.colors.branding};
     color: ${(props) => props.theme.colors.background};

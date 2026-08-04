@@ -1,5 +1,4 @@
-import React, { useEffect, useState, useContext } from "react";
-import Image from "next/image";
+import React, { useState, useContext } from "react";
 import styled from "styled-components";
 
 //Contexto
@@ -98,7 +97,7 @@ export default function SwitchThemeButton() {
 			<LightDown />
 			<SwitchButton>
 				<label className="switch">
-					<input type="checkbox" checked={checked} onClick={handleCheckSwitch} readOnly />
+					<input type="checkbox" checked={checked} onChange={handleCheckSwitch} aria-label="Cambiar tema" />
 					<span className="slider round"></span>
 				</label>
 			</SwitchButton>

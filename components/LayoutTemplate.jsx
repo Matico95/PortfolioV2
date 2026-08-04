@@ -3,10 +3,9 @@ import React, { useContext, useState } from "react";
 //Third part librarys
 import Link from "next/link";
 import styled from "styled-components";
-import Fade from "react-reveal/Fade";
 
 //Custom components
-import SwitchThemeButton from "@/components/SwitchThemeButton";
+import Fade from "@/components/Fade";
 import LanguageSwitchButton from "@/components/LanguageSwitchButton";
 
 //Contexto
@@ -143,21 +142,6 @@ const NavbarOption = styled.h4`
 
 	@media (max-width: 900px) {
 		font-size: ${(props) => props.theme.fontSizes.xs};
-	}
-`;
-
-const SideBarTheme = styled.aside`
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	flex-direction: column;
-	width: 60px;
-	height: 100vh;
-	position: fixed;
-	left: 0;
-
-	@media (max-width: 600px) {
-		display: none;
 	}
 `;
 

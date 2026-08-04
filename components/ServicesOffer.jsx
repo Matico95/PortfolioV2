@@ -1,20 +1,20 @@
-import React, { useContext } from "react";
+import React, { useContext, useState } from "react";
 import styled from "styled-components";
-import ScrollAnimation from "react-animate-on-scroll";
-import { useState } from "react";
 
 //Styled icons
 import { Robot } from "@styled-icons/fa-solid/Robot";
 import { DesignServices } from "@styled-icons/material-rounded/DesignServices";
 import { CodeBlock } from "@styled-icons/boxicons-regular/CodeBlock";
+import { Cloud } from "@styled-icons/boxicons-regular/Cloud";
+import { Node } from "@styled-icons/fa-brands/Node";
 import { SiAlgolia, SiFirebase, SiSupabase, SiMake, SiCodemagic, SiReact, SiFlutter, SiPython, SiStripe, SiGit, SiDocker, SiNetlify, SiZapier, SiN8N } from "react-icons/si";
-
 
 //Contexto
 import { SettingsContext } from "@/context/SettingsContext";
+
+//Custom components
+import ScrollAnimation from "@/components/ScrollAnimation";
 import Tooltip from "@/components/Tooltip";
-import { Cloud } from "styled-icons/boxicons-regular";
-import { Node } from "styled-icons/fa-brands";
 
 const CardService = styled.div`
 	display: flex;
@@ -149,7 +149,7 @@ const icon = (icono, text) =>{
 	)
 }
 
-export default function _ServicesOffer() {
+export default function ServicesOffer() {
 	const { language } = useContext(SettingsContext);
 	return (
 		<SectionServices id="section-services">

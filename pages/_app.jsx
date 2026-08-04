@@ -1,3 +1,4 @@
+import "animate.css";
 import "../styles/font.css";
 import Script from "next/script";
 import GlobalStyle from "../styles/globalStyle";

@@ -7,7 +7,8 @@
 			"@/helpers/*": ["helpers/*"],
 			"@/context/*": ["context/*"],
 			"@/public/*": ["public/*"],
-			"@/config/*": ["config/*"]
+			"@/config/*": ["config/*"],
+			"@/lib/*": ["lib/*"]
 		}
 	}
 }

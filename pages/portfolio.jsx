@@ -1,6 +1,5 @@
 import React, { useState, useContext } from "react";
 import styled from "styled-components";
-import ScrollAnimation from "react-animate-on-scroll";
 
 //Contexto
 import { SettingsContext } from "@/context/SettingsContext";
@@ -9,19 +8,17 @@ import { SettingsContext } from "@/context/SettingsContext";
 import { TitleSection, ContainerTitleSection, BodyText } from "@/styles/ui";
 
 //Ícones
-import { ReactLogo } from "@styled-icons/boxicons-logos/ReactLogo";
-import { Css3 } from "@styled-icons/boxicons-logos/Css3";
+import { ReactLogo, Css3, Flutter, Git } from "@styled-icons/boxicons-logos";
 import { Filter } from "@styled-icons/fa-solid/Filter";
+import { Aws, Laravel, Bootstrap, Algolia, Angular, Node } from "@styled-icons/fa-brands";
 import { Live } from "@styled-icons/fluentui-system-filled/Live";
+import { Expo, Firebase, Materialui, Nestjs, Netlify, Nextdotjs, Redux, Spring, Styledcomponents, Supabase, Swagger, Typescript } from "@styled-icons/simple-icons";
+import { Reactjs } from "@styled-icons/remix-fill";
+import { SiAlgolia, SiCodemagic, SiFirebase, SiMapbox, SiN8N, SiNetlify, SiReact, SiStripe } from "react-icons/si";
 
 //Custom components
+import ScrollAnimation from "@/components/ScrollAnimation";
 import Tooltip from "@/components/Tooltip";
-import Image from "next/image";
-import { Expo, Firebase, Materialui, Nestjs, Netlify, Nextdotjs, Redux, Spring, Styledcomponents, Supabase, Swagger, Typescript } from "styled-icons/simple-icons";
-import { Flutter, Git } from "styled-icons/boxicons-logos";
-import { Aws, Laravel, Bootstrap, Algolia, Angular, Node } from "styled-icons/fa-brands";
-import { Reactjs } from "styled-icons/remix-fill";
-import { SiAlgolia, SiCodemagic, SiFirebase, SiMapbox, SiN8N, SiNetlify, SiReact, SiStripe } from "react-icons/si";
 
 const ContainerGrid = styled.div`
 	display: grid;
@@ -59,7 +56,7 @@ const WrapperProjectCard = styled.div`
 		bottom: 10px;
 	}
 
-	:hover {
+	&:hover {
 		border: 1px solid ${(props) => props.theme.colors.branding};
 		//transform: scale(1.01);
 		//box-shadow: 0px 0px 40px 0px ${(props) => props.theme.colors.branding}5E;
@@ -201,9 +198,9 @@ const WrapperButtons = styled.div`
 `;
 
 const Chip = styled.span`
-	color: ${(props) => (props.active == true ? props.theme.colors.backgroundSecondary : props.theme.colors.inactiveTitle)};
-	background-color: ${(props) => (props.active == true ? props.theme.colors.branding : props.theme.colors.backgroundSecondary)};
-	border: 1px solid ${(props) => (props.active == true ? props.theme.colors.branding : props.theme.colors.inactiveTitle)};
+	color: ${(props) => (props.$active == true ? props.theme.colors.backgroundSecondary : props.theme.colors.inactiveTitle)};
+	background-color: ${(props) => (props.$active == true ? props.theme.colors.branding : props.theme.colors.backgroundSecondary)};
+	border: 1px solid ${(props) => (props.$active == true ? props.theme.colors.branding : props.theme.colors.inactiveTitle)};
 	padding: 2px 7px 3px 7px;
 	margin: 3px;
 	border-radius: 4px;
@@ -250,7 +247,9 @@ const SectionPortifolio = styled.section`
 	padding-top: 60px;
 `;
 
-const ButtonP = styled.a`
+//`span` y no `a`: se renderiza dentro de un <a>, y anidar anclas es HTML
+//inválido; el navegador cierra el <a> externo y rompe la hidratación.
+const ButtonP = styled.span`
 	z-index: 1;
 	position: relative;
 	width: 200px;
@@ -285,8 +284,9 @@ const ButtonP = styled.a`
 
 export default function Portifolio() {
 	const { language } = useContext(SettingsContext);
-	const [stack, setStack] = useState(language.portifolioPage.labelFilter);
-	const [view, setView] = useState("grid");
+	//Guarda el id del filtro activo ("*", "WEB", "MOVIL"), no su etiqueta traducida:
+	//así el chip correcto queda marcado también al cambiar de idioma.
+	const [stack, setStack] = useState("*");
 
 let projects = [
 	{
@@ -444,21 +444,10 @@ let projects = [
 ];
 
 
-	React.useEffect(() => {
-		setArray_projects(projects)
-	  }, [language]);
+	//La lista se deriva en cada render a partir del filtro activo: al cambiar de
+	//idioma se reconstruye sola y no hace falta sincronizarla con un efecto.
+	const array_projects = projects.filter((item) => item.typeProject.includes(stack));
 
-
-	function handleFilter(id) {
-		const p = projects.filter((item) => item.typeProject.includes(id))
-		setArray_projects(p)
-	}
-
-	function handleView(event) {
-		setView(event.target.id);
-	}
-	
-	const [array_projects, setArray_projects] = useState(projects);
 	return (
 		<SectionPortifolio id="section-portifolio">
 			<ContainerTitleSection>
@@ -470,33 +459,30 @@ let projects = [
 				<Chip
 					id="*"
 					onClick={(event) => {
-						handleFilter(event.target.id);
 						setStack(event.target.id)
 					}}
-					active={stack.includes("*") ? true : false}>
+					$active={stack.includes("*") ? true : false}>
 					{language.portifolioPage.labelFilter}
 				</Chip>
 				<Chip
 					id="WEB"
 					onClick={(event) => {
-						handleFilter(event.target.id);
 						setStack(event.target.id);
 					}}
-					active={stack.includes("WEB") ? true : false}>
+					$active={stack.includes("WEB") ? true : false}>
 					WEB
 				</Chip>
 				<Chip
 					id="MOVIL"
 					onClick={(event) => {
-						handleFilter(event.target.id);
 						setStack(event.target.id);
 					}}
-					active={stack.includes("MOVIL") ? true : false}>
+					$active={stack.includes("MOVIL") ? true : false}>
 					MOVIL
 				</Chip>
 			</ChipTechOptions>
 
-			<ContainerGrid view={view}>
+			<ContainerGrid>
 				{array_projects.map((project, index) => (
 					<ScrollAnimation animateIn="fadeIn" animateOnce key={index}>
 						<WrapperProjectCard>

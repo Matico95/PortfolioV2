@@ -2,12 +2,11 @@ import React, { useContext } from "react";
 
 //Third's librarys
 import Link from "next/link";
-import styled from "styled-components";
-import Typed from "react-typed";
-import { useTheme } from "styled-components";
-import ProgressBar from "react-progressbar-on-scroll";
+import styled, { useTheme } from "styled-components";
+import { ReactTyped } from "react-typed";
 
 //Custom components
+import ScrollProgressBar from "@/components/ScrollProgressBar";
 import Head from "@/components/Head";
 import SocialNetworkRowStack from "@/components/SocialNetworkRowStack";
 import LandingAnimation from "@/components/LandingPageAnimation";
@@ -117,9 +116,14 @@ const ContainerAnimation = styled.div`
 	}
 `;
 
-const ButtonSaibaMais = styled.button`
+//`span` y no `button`: va dentro del <a> que genera <Link>, y un <a> no puede
+//contener elementos interactivos. El <a> ya aporta el comportamiento de enlace.
+const ButtonSaibaMais = styled.span`
 	z-index: 1;
 	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
 	width: 200px;
 	height: 44px;
 	margin-top: 15px;
@@ -161,7 +165,7 @@ export default function HomePage() {
 	return (
 		<SectionHomePage id="section-home">
 			<FloatNavigationBar />
-			<ProgressBar color={theme.colors.branding} height={5} />
+			<ScrollProgressBar color={theme.colors.branding} height={5} />
 			<Head
 				title="Portfólio de Matias Rejas"
 				metaDescription="Portafólio Web de Matias Rejas."
@@ -170,7 +174,7 @@ export default function HomePage() {
 			<LandingPageContainer>
 				<TitleLandingContainer>
 					<SubTitleLanding>{language.landingPage.apresentationText}</SubTitleLanding>
-					<Typed strings={["Matias Rejas"]} typeSpeed={80} className="type-string " />
+					<ReactTyped strings={["Matias Rejas"]} typeSpeed={80} className="type-string" />
 					<SubTitleLanding>{language.landingPage.resumeText}</SubTitleLanding>
 					<Link href="#section-sobre-mim" passHref>
 						<ButtonSaibaMais>{language.landingPage.buttonText}</ButtonSaibaMais>

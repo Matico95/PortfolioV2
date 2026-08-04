@@ -1,5 +1,4 @@
-import React, { useEffect, useState, useContext } from "react";
-import Image from "next/image";
+import React, { useState, useContext } from "react";
 import styled from "styled-components";
 
 //Contexto
@@ -91,7 +90,7 @@ export default function LanguageSwitchButton() {
 			Español
 			<SwitchButton>
 				<label className="switch">
-					<input type="checkbox" checked={checked} onClick={handleCheckSwitch} readOnly data-splitbee-event="language-change" />
+					<input type="checkbox" checked={checked} onChange={handleCheckSwitch} data-splitbee-event="language-change" aria-label="Cambiar idioma" />
 					<span className="slider round"></span>
 				</label>
 			</SwitchButton>

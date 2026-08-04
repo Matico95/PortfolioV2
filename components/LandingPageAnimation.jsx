@@ -1,7 +1,5 @@
-import React, { useState } from "react";
-import styled from "styled-components";
-import Lottie from "react-lottie";
-import { useTheme } from "styled-components";
+import styled, { useTheme } from "styled-components";
+import Lottie from "lottie-react";
 
 //Lotties
 import AnimationYellowBackground from "@/public/lotties/landing-page-yellow.json";
@@ -48,21 +46,16 @@ const AnimationsToShow = {
 
 export default function LogoReact() {
 	const theme = useTheme();
-	const [isStopped] = useState(false);
-	const [isPaused] = useState(false);
-
-	var defaultOptions = {
-		loop: true,
-		autoplay: true,
-		animationData: AnimationsToShow[theme.name],
-		rendererSettings: {
-			preserveAspectRatio: "xMidYMid slice",
-		},
-	};
 
 	return (
 		<ContainerLottie>
-			<Lottie options={defaultOptions} height={"100%"} width={"100%"} isStopped={isStopped} isPaused={isPaused} isClickToPauseDisabled={true} />
+			<Lottie
+				animationData={AnimationsToShow[theme.name]}
+				loop
+				autoplay
+				rendererSettings={{ preserveAspectRatio: "xMidYMid slice" }}
+				style={{ width: "100%", height: "100%" }}
+			/>
 		</ContainerLottie>
 	);
 }
