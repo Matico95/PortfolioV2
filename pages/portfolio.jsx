@@ -27,6 +27,15 @@ const ContainerGrid = styled.div`
 	gap: 20px;
 	transition: all 0.3s ease;
 
+	/* Cada celda contiene el wrapper de ScrollAnimation. La celda ya se estira a
+	   la altura de la fila, pero la tarjeta de adentro solo medía su contenido y
+	   dos tarjetas de la misma fila quedaban desparejas. Se resuelve con flex y
+	   no con height: 100%, que contra una fila "auto" resuelve a "auto". */
+	> div {
+		display: flex;
+		flex-direction: column;
+	}
+
 	@media (max-width: 1600px) {
 		width: 85%;
 	}
@@ -43,6 +52,7 @@ const WrapperProjectCard = styled.div`
 	justify-content: space-between;
 	flex-direction: column;
 	min-height: 270px;
+	flex: 1;
 	background-color: ${(props) => props.theme.colors.backgroundSecondary};
 	border-radius: 4px;
 	padding: 20px;
@@ -94,6 +104,17 @@ const WrapperTechStack = styled.div`
 		height: 22px;
 		margin-right: 3px;
 		color: ${(props) => props.theme.colors.inactiveTitle};
+		transition: all 0.3s ease;
+	}
+
+	/* Algunos íconos son archivos .svg cargados con img, así que la propiedad
+	   color no les aplica y conservan su color original. El filtro los aplana
+	   al mismo gris que los vectoriales (inactiveTitle, #8b8b8b -> 139/255). */
+	img {
+		width: 22px;
+		height: 22px;
+		margin-right: 3px;
+		filter: brightness(0) invert(0.545);
 		transition: all 0.3s ease;
 	}
 
@@ -289,6 +310,34 @@ export default function Portifolio() {
 	const [stack, setStack] = useState("*");
 
 let projects = [
+	{
+		id: 12,
+		title: language.portifolioPage.projects.id_12.title,
+		description: language.portifolioPage.projects.id_12.description,
+		liveDemoUrl: null,
+		image: "/img/12.png",
+		techs: [
+			<Tooltip toolTipText="React"><SiReact /></Tooltip>,
+			<Tooltip toolTipText="TypeScript"><Typescript /></Tooltip>,
+			<Tooltip toolTipText="Lovable"><img src="/svg/lovable.svg" alt="Lovable" width={22} height={22} /></Tooltip>
+		],
+		sourceCodeLink: "https://app.santacruz.gob.bo/",
+		typeProject: ["WEB", "*"]
+	},
+	{
+		id: 11,
+		title: language.portifolioPage.projects.id_11.title,
+		description: language.portifolioPage.projects.id_11.description,
+		liveDemoUrl: null,
+		image: "/img/11.png",
+		techs: [
+			<Tooltip toolTipText="Next.js"><Nextdotjs /></Tooltip>,
+			<Tooltip toolTipText="NestJS"><Nestjs /></Tooltip>,
+			<Tooltip toolTipText="TypeScript"><Typescript /></Tooltip>
+		],
+		sourceCodeLink: "https://sjdd.santacruz.gob.bo/",
+		typeProject: ["WEB", "*"]
+	},
 	{
 		id: 10,
 		title: language.portifolioPage.projects.id_10.title,

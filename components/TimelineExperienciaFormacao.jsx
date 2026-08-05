@@ -73,6 +73,34 @@ export default function TimelinePortifolio(props) {
 				iconStyle={{ background: theme.colors.branding, color: "#fff", boxShadow: `0 0 0 0px ${theme.colors.branding}` }}
 				icon={<WorkIcon />}>
 				<TimelineContent>
+					<h3 style={{ color: theme.colors.backgroundSecondary, backgroundColor: theme.colors.branding, padding: "0 6px 0 6px", borderRadius: "4px" }}>
+						Feb. 2026 - {language.experiencePage.timeline.labelPresent}
+					</h3>
+					<BoldText>
+						{language.experiencePage.timeline.labelCompany}: <span>Gobierno Autónomo Departamental de Santa Cruz</span>
+					</BoldText>
+					<BoldText>
+						{language.experiencePage.timeline.labelDep}: <span>Desarrollo</span>
+					</BoldText>
+					<BoldText>
+						{language.experiencePage.timeline.labelPosition}: <span>{language.experiencePage.timeline.job7}</span>
+					</BoldText>
+					<BoldText>
+						{language.experiencePage.timeline.labelFunc}: <span>
+							<div>{language.experiencePage.timeline.job7_1}</div>
+							<div>{language.experiencePage.timeline.job7_2}</div>
+							<div>{language.experiencePage.timeline.job7_3}</div>
+							<div>{language.experiencePage.timeline.job7_4}</div>
+						</span>
+					</BoldText>
+				</TimelineContent>
+			</VerticalTimelineElement>
+			<VerticalTimelineElement
+				className="vertical-timeline-element--work"
+				contentStyle={{ color: "#000", borderBottom: `8px solid ${theme.colors.branding}`, boxShadow: "0px 0px 0px 0px #ccc" }}
+				iconStyle={{ background: theme.colors.branding, color: "#fff", boxShadow: `0 0 0 0px ${theme.colors.branding}` }}
+				icon={<WorkIcon />}>
+				<TimelineContent>
 					<h3 style={{ color: theme.colors.backgroundSecondary, backgroundColor: theme.colors.branding, padding: "0 6px 0 6px", borderRadius: "4px" }}>2025 - 2026</h3>
 					<BoldText>
 						{language.experiencePage.timeline.labelCompany}: <span>Motoclick (Nexus Patio)</span>

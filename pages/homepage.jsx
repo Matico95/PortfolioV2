@@ -116,9 +116,11 @@ const ContainerAnimation = styled.div`
 	}
 `;
 
-//`span` y no `button`: va dentro del <a> que genera <Link>, y un <a> no puede
-//contener elementos interactivos. El <a> ya aporta el comportamiento de enlace.
-const ButtonSaibaMais = styled.span`
+//Estilos aplicados directamente sobre el <a> que genera <Link> (no sobre un
+//hijo adentro): un <a> sin ancho propio se ajusta a su contenido, así que un
+//`width: %` en un hijo suyo queda en referencia circular y el navegador lo
+//resuelve encogiendo el botón al ancho mínimo del texto.
+const ButtonSaibaMais = styled(Link)`
 	z-index: 1;
 	position: relative;
 	display: flex;
@@ -176,9 +178,7 @@ export default function HomePage() {
 					<SubTitleLanding>{language.landingPage.apresentationText}</SubTitleLanding>
 					<ReactTyped strings={["Matias Rejas"]} typeSpeed={80} className="type-string" />
 					<SubTitleLanding>{language.landingPage.resumeText}</SubTitleLanding>
-					<Link href="#section-sobre-mim" passHref>
-						<ButtonSaibaMais>{language.landingPage.buttonText}</ButtonSaibaMais>
-					</Link>
+					<ButtonSaibaMais href="#section-sobre-mim">{language.landingPage.buttonText}</ButtonSaibaMais>
 					<SocialNetworkRowStack />
 				</TitleLandingContainer>
 				<ContainerAnimation>

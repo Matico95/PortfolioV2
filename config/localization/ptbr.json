@@ -36,7 +36,7 @@
   },
   "aboutMePage": {
     "title": "SOBRE MÍ",
-    "paragraph_one": "Soy un desarrollador fullstack versátil, con más de 6 años de experiencia construyendo productos digitales y una sólida trayectoria en ecosistemas de startups.",
+    "paragraph_one": "Soy un desarrollador fullstack versátil, con más de 6 años liderando y construyendo productos digitales de punta a punta.",
     "paragraph_two": "A lo largo de mi carrera he estado involucrado en todas las etapas del desarrollo: desde la concepción de la idea y validación inicial, hasta la implementación, despliegue y evolución de las soluciones. He trabajado tanto en roles técnicos como de liderazgo, combinando visión estratégica con ejecución práctica.",
     "paragraph_three": "Mi enfoque está en detectar oportunidades de mejora y automatización de procesos internos, optimizando tiempos, recursos y asegurando que cada proyecto logre avanzar con rapidez y solidez en entornos de constante cambio.",
     "alt_dev_img": "Desarrollador Matias Rejas",
@@ -49,6 +49,14 @@
     "labelFilter": "TODO",
     "view": "Ver Proyecto",
     "projects": {
+      "id_12": {
+        "title": "App ciudadana - Gobernación de Santa Cruz",
+        "description": "Ventanilla única digital del Gobierno Autónomo Departamental de Santa Cruz. Integra en una sola plataforma el módulo de trámites, el de reserva de fichas médicas y un sistema de reportes y alerta temprana de incendios."
+      },
+      "id_11": {
+        "title": "Fichas médicas - Hospital San Juan de Dios",
+        "description": "Plataforma de reserva en línea de fichas de atención para el Hospital San Juan de Dios (tercer nivel), con más de 34 especialidades disponibles. El paciente reserva su ficha en minutos con su hoja de referencia o su Formulario N°4 de tránsito."
+      },
       "id_10": {
         "title": "Campaña de emails interactivos",
         "description": "Automatizacion para campañas masivas de emails interactivos con dashboard para dar seguimiento a las metricas de clics por dispositivos y agrupados por tipo de campaña."
@@ -104,6 +112,7 @@
       "labelDep": "Departamento",
       "labelExtensionCourse": "Curso de extension",
       "labelFunc": "Funciones",
+      "labelPresent": "Actualidad",
       "cert": "Ver Certificado",
       "title1": "Plataformas de Marketing Digital & Social Media Business",
       "title2": "Analisis de trafico para el descubrimiento de ataques informaticos con Wireshark",
@@ -137,7 +146,12 @@
       "job6_1": "-Construcción y mantenimiento de APIs",
       "job6_2": "-Gestión y despliegue de contenedores.",
       "job6_3": "-Automatización de procesos (N8N)",
-      "job6_4": "-Estructuración de logs y monitoreo."
+      "job6_4": "-Estructuración de logs y monitoreo.",
+      "job7": "Full Stack Developer",
+      "job7_1": "-Desarrollo full stack de plataformas digitales.",
+      "job7_2": "-Definición de arquitectura y stack tecnológico.",
+      "job7_3": "-Infraestructura y despliegues en producción.",
+      "job7_4": "-Coordinación de proyectos entre distintas áreas."
     }
   },
   "footer": {

@@ -36,7 +36,7 @@
   },
   "aboutMePage": {
     "title": "ABOUT ME",
-    "paragraph_one": "I am a versatile fullstack developer with over 6 years of experience building digital products and a solid background in startup ecosystems.",
+    "paragraph_one": "I am a versatile fullstack developer with over 6 years leading and building digital products end to end.",
     "paragraph_two": "Throughout my career, I have been involved in all stages of development: from idea conception and early validation, to implementation, deployment, and continuous improvement. I have worked in both technical and leadership roles, combining strategic vision with hands-on execution.",
     "paragraph_three": "My focus is on identifying opportunities for improvement and process automation, optimizing time and resources, and ensuring that each project advances quickly and reliably in ever-changing environments.",
     "alt_dev_img": "Developer Matias Rejas",
@@ -49,6 +49,14 @@
     "labelFilter": "ALL",
     "view": "View Project",
     "projects": {
+      "id_12": {
+        "title": "Citizen App - Santa Cruz Departmental Government",
+        "description": "Single digital service window for the Autonomous Departmental Government of Santa Cruz. It brings together a government procedures module, medical appointment booking and a wildfire reporting and early-warning system in one platform."
+      },
+      "id_11": {
+        "title": "Medical Appointments - Hospital San Juan de Dios",
+        "description": "Online appointment booking platform for Hospital San Juan de Dios (tertiary care), covering more than 34 specialties. Patients book their appointment in minutes using their referral sheet or their Form No. 4 transit document."
+      },
       "id_10": {
         "title": "Interactive Email Campaign",
         "description": "Automation for large-scale interactive email campaigns with a dashboard to track click metrics by device and grouped by campaign type."
@@ -104,6 +112,7 @@
       "labelDep": "Department",
       "labelExtensionCourse": "Extension Course",
       "labelFunc": "Functions",
+      "labelPresent": "Present",
       "cert": "View Certificate",
       "title1": "Digital Marketing Platforms & Social Media Business",
       "title2": "Traffic Analysis for Detecting Cyber Attacks with Wireshark",
@@ -137,7 +146,12 @@
       "job6_1": "-API development and maintenance.",
       "job6_2": "-Container management and deployment.",
       "job6_3": "-Process automation (n8n).",
-      "job6_4": "-Log structuring and monitoring."
+      "job6_4": "-Log structuring and monitoring.",
+      "job7": "Full Stack Developer",
+      "job7_1": "-Full stack development of digital platforms.",
+      "job7_2": "-Architecture and technology stack definition.",
+      "job7_3": "-Infrastructure and production deployments.",
+      "job7_4": "-Project coordination across different areas."
     }
   },
   "footer": {
