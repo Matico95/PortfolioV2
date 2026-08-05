@@ -74,7 +74,7 @@ export default function TimelinePortifolio(props) {
 				icon={<WorkIcon />}>
 				<TimelineContent>
 					<h3 style={{ color: theme.colors.backgroundSecondary, backgroundColor: theme.colors.branding, padding: "0 6px 0 6px", borderRadius: "4px" }}>
-						Feb. 2026 - {language.experiencePage.timeline.labelPresent}
+						2026 - {language.experiencePage.timeline.labelPresent}
 					</h3>
 					<BoldText>
 						{language.experiencePage.timeline.labelCompany}: <span>Gobierno Autónomo Departamental de Santa Cruz</span>
