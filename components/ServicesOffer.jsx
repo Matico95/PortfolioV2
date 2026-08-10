@@ -2,12 +2,14 @@ import React, { useContext, useState } from "react";
 import styled from "styled-components";
 
 //Styled icons
-import { Robot } from "@styled-icons/fa-solid/Robot";
+import { Server } from "@styled-icons/fa-solid/Server";
 import { DesignServices } from "@styled-icons/material-rounded/DesignServices";
 import { CodeBlock } from "@styled-icons/boxicons-regular/CodeBlock";
 import { Cloud } from "@styled-icons/boxicons-regular/Cloud";
 import { Node } from "@styled-icons/fa-brands/Node";
-import { SiAlgolia, SiFirebase, SiSupabase, SiMake, SiCodemagic, SiReact, SiFlutter, SiPython, SiStripe, SiGit, SiDocker, SiNetlify, SiZapier, SiN8N } from "react-icons/si";
+import { Angular } from "@styled-icons/fa-brands/Angular";
+import { Nextdotjs, Nestjs, Spring, Typescript } from "@styled-icons/simple-icons";
+import { SiAlgolia, SiFirebase, SiSupabase, SiCodemagic, SiReact, SiStripe, SiGit, SiDocker, SiGraphql } from "react-icons/si";
 
 //Contexto
 import { SettingsContext } from "@/context/SettingsContext";
@@ -161,37 +163,15 @@ export default function ServicesOffer() {
 					<CardService>
 						<CodeBlock />
 						<h3>{language.servicesOffer.cards.develop.title}</h3>
-						{icon([<SiReact />,<Node />,<SiFlutter />,<SiPython />],['React','Node','Flutter','Python'])}
+						{icon([<SiReact />,<Nextdotjs />,<Angular />,<Typescript />],['React','Next.js','Angular','TypeScript'])}
 						<p>{language.servicesOffer.cards.develop.contentText}</p>
 					</CardService>
 				</ScrollAnimation>
 				<ScrollAnimation animateIn="fadeIn" animateOnce delay={400}>
 					<CardService>
-						<Robot />
+						<Server />
 						<h3>{language.servicesOffer.cards.design.title}</h3>
-						{icon([<img
-							src="/svg/flutterflow.svg"
-							alt="Flutterflow"
-							width={56}
-							height={56}
-							style={{
-								filter: "brightness(0) invert(0.8)",
-								transition: "filter 0.3s ease", marginBottom: "10px"
-							}}
-							onMouseOver={(e) => (e.currentTarget.style.filter = "brightness(0) invert(0)")}
-							onMouseOut={(e) => (e.currentTarget.style.filter = "brightness(0) invert(0.8)")}
-							/>,<img
-							src="/svg/lovable.svg"
-							alt="Lovable"
-							width={34}
-							height={34}
-							style={{
-								filter: "brightness(0) invert(0.8)",
-								transition: "filter 0.3s ease", marginBottom: "10px"
-							}}
-							onMouseOver={(e) => (e.currentTarget.style.filter = "brightness(0) invert(0)")}
-							onMouseOut={(e) => (e.currentTarget.style.filter = "brightness(0) invert(0.8)")}
-							/>,<SiMake />,<SiN8N />],['Flutterflow','Lovable','Make','N8N'])}
+						{icon([<Node />,<Nestjs />,<Spring />,<SiGraphql />],['Node.js','NestJS','Spring Boot','GraphQL'])}
 						<p>{language.servicesOffer.cards.design.contentText}</p>
 					</CardService>
 				</ScrollAnimation>

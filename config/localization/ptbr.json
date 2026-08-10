@@ -17,12 +17,12 @@
     "title": "HABILIDADES",
     "cards": {
       "develop": {
-        "title": "Stack",
-        "contentText": "Entornos que mas uso para desarrollar mis proyectos."
+        "title": "Frontend",
+        "contentText": "Interfaces modernas y reactivas para experiencias de usuario fluidas."
       },
       "design": {
-        "title": "No-Code",
-        "contentText": "Herramientas visuales y automatizaciones que suelo usar."
+        "title": "Backend",
+        "contentText": "APIs robustas y servicios escalables que sostienen cada producto."
       },
       "framework": {
         "title": "Cloud",
@@ -49,6 +49,10 @@
     "labelFilter": "TODO",
     "view": "Ver Proyecto",
     "projects": {
+      "id_13": {
+        "title": "Proceso Interno Hospitales",
+        "description": "Sistema que digitaliza y automatiza el flujo interno de atención hospitalaria: triaje, enfermería, consulta médica y estadística, reemplazando registros en papel por un único circuito digital compartido entre las distintas áreas del hospital."
+      },
       "id_12": {
         "title": "App ciudadana - Gobernación de Santa Cruz",
         "description": "Ventanilla única digital del Gobierno Autónomo Departamental de Santa Cruz. Integra en una sola plataforma el módulo de trámites, el de reserva de fichas médicas y un sistema de reportes y alerta temprana de incendios."
@@ -145,7 +149,7 @@
       "job6": "Full Stack Developer",
       "job6_1": "-Construcción y mantenimiento de APIs",
       "job6_2": "-Gestión y despliegue de contenedores.",
-      "job6_3": "-Automatización de procesos (N8N)",
+      "job6_3": "-Automatización de procesos",
       "job6_4": "-Estructuración de logs y monitoreo.",
       "job7": "Full Stack Developer",
       "job7_1": "-Desarrollo full stack de plataformas digitales.",

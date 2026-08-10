@@ -311,6 +311,20 @@ export default function Portifolio() {
 
 let projects = [
 	{
+		id: 13,
+		title: language.portifolioPage.projects.id_13.title,
+		description: language.portifolioPage.projects.id_13.description,
+		liveDemoUrl: null,
+		image: "/img/13.png",
+		techs: [
+			<Tooltip toolTipText="React"><SiReact /></Tooltip>,
+			<Tooltip toolTipText="NestJS"><Nestjs /></Tooltip>,
+			<Tooltip toolTipText="TypeScript"><Typescript /></Tooltip>
+		],
+		sourceCodeLink: null,
+		typeProject: ["WEB", "*"]
+	},
+	{
 		id: 12,
 		title: language.portifolioPage.projects.id_12.title,
 		description: language.portifolioPage.projects.id_12.description,
@@ -572,9 +586,11 @@ let projects = [
 										</a>
 									)}
 
-									<a href={project.sourceCodeLink} target="_blank" rel="noreferrer">
-										<ButtonP>{language.portifolioPage.view}</ButtonP>
-									</a>
+									{project.sourceCodeLink != null && (
+										<a href={project.sourceCodeLink} target="_blank" rel="noreferrer">
+											<ButtonP>{language.portifolioPage.view}</ButtonP>
+										</a>
+									)}
 								</WrapperButtons>
 							</WrapperTechStack>
 						</WrapperProjectCard>
