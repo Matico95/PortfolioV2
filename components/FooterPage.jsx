@@ -190,7 +190,7 @@ export default function FooterPage(props) {
 				<div></div>
 				<div className="build-and-button-top">
 					<TextBuildProject>
-					© MATIAS REJAS GUERRA, 2023
+					© MATIAS REJAS GUERRA, {new Date().getFullYear()}
 					</TextBuildProject>
 				</div>
 			</ContainerBuildCopyright>

@@ -58,8 +58,8 @@
         "description": "Single digital service window for the Autonomous Departmental Government of Santa Cruz. It brings together a government procedures module, medical appointment booking and a wildfire reporting and early-warning system in one platform."
       },
       "id_11": {
-        "title": "Medical Appointments - Hospital San Juan de Dios",
-        "description": "Online appointment booking platform for Hospital San Juan de Dios (tertiary care), covering more than 34 specialties. A telemedicine module was recently added for remote consultations, connected to tertiary-care hospitals so patients can be referred when their case requires it."
+        "title": "Digital Medical Appointments & Telemedicine",
+        "description": "Santa Cruz Departmental Government platform for booking medical appointments online at every tertiary-care hospital in the department. It uses OCR to read the patient's referral sheet and transit form, and includes a telemedicine module for video consultations, with referral to hospitals when a case requires it."
       },
       "id_10": {
         "title": "Interactive Email Campaign",
@@ -115,7 +115,7 @@
       "labelProfessionalCourse": "Professional Course",
       "labelDep": "Department",
       "labelExtensionCourse": "Extension Course",
-      "labelFunc": "Functions",
+      "labelFunc": "Responsibilities",
       "labelPresent": "Present",
       "cert": "View Certificate",
       "title1": "Digital Marketing Platforms & Social Media Business",

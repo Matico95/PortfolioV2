@@ -65,7 +65,7 @@ export default function SocialNetworkRowStack() {
 	return (
 		<SocialMediaContainer>
 
-			<ButtonSocialMediaIcon href="https://github.com/Matute95" target="_blank">
+			<ButtonSocialMediaIcon href="https://github.com/Matico95" target="_blank">
 				<Github />
 			</ButtonSocialMediaIcon>
 

@@ -58,12 +58,12 @@
         "description": "Ventanilla única digital del Gobierno Autónomo Departamental de Santa Cruz. Integra en una sola plataforma el módulo de trámites, el de reserva de fichas médicas y un sistema de reportes y alerta temprana de incendios."
       },
       "id_11": {
-        "title": "Fichas médicas - Hospital San Juan de Dios",
-        "description": "Plataforma de reserva en línea de fichas de atención para el Hospital San Juan de Dios (tercer nivel), con más de 34 especialidades disponibles. Recientemente se integró un módulo de telemedicina para atender pacientes a distancia, conectado con los hospitales de tercer nivel para derivarlos cuando el caso lo requiere."
+        "title": "Fichas médicas digitales y Telemedicina",
+        "description": "Plataforma de la Gobernación de Santa Cruz para reservar fichas médicas en línea en todos los hospitales de tercer nivel del departamento. Usa OCR para leer la hoja de referencia y el formulario de tránsito del paciente, e incluye un módulo de telemedicina para consultas por videollamada, con derivación a los hospitales cuando el caso lo requiere."
       },
       "id_10": {
         "title": "Campaña de emails interactivos",
-        "description": "Automatizacion para campañas masivas de emails interactivos con dashboard para dar seguimiento a las metricas de clics por dispositivos y agrupados por tipo de campaña."
+        "description": "Automatización para campañas masivas de emails interactivos con dashboard para dar seguimiento a las métricas de clics por dispositivo, agrupadas por tipo de campaña."
       },
       "id_9": {
         "title": "API QR Multi provider",
@@ -71,23 +71,23 @@
       },
       "id_8": {
         "title": "OpenVote App",
-        "description": "Aplicacion para la gestion de militancia de partidos politicos que ofrece una manera visual de ver y crear eventos en el mapa que es compartido con los demas miembros con restricciones por nivel."
+        "description": "Aplicación para la gestión de militancia de partidos políticos que ofrece una manera visual de ver y crear eventos en el mapa que es compartido con los demás miembros con restricciones por nivel."
       },
       "id_7": {
         "title": "OpenCities Web",
-        "description": "Pagina oficial de opencities que ademas del sitio estatico contiene una web app que es basicamente lo mismo que la app movil pero con apartados para el colaborador, como un dashboard y un crm."
+        "description": "Página oficial de OpenCities que, además del sitio estático, contiene una web app que es básicamente lo mismo que la app móvil, pero con apartados para el colaborador, como un dashboard y un CRM."
       },
       "id_6": {
         "title": "OpenCities App",
-        "description": "La aplicacion funciona como un centro de reportes de incidentes que alerta a los usuarios cercanos y tambien a los colaboradores que atienden ese tipo de reportes"
+        "description": "La aplicación funciona como un centro de reportes de incidentes que alerta a los usuarios cercanos y también a los colaboradores que atienden ese tipo de reportes."
       },
       "id_5": {
         "title": "GoBox App",
-        "description": "Una aplicacion tipo delivery de materiales de construccion, pero con herramientas que ayudan a visualizar y gestionar variables relacionadas al rubro de la construccion."
+        "description": "Una aplicación tipo delivery de materiales de construcción, pero con herramientas que ayudan a visualizar y gestionar variables relacionadas al rubro de la construcción."
       },
       "id_4": {
         "title": "GoBox CRM",
-        "description": "Aplicacion web desarrollada con Angular en el frontend con primeNG y Supabase como backend que tiene una enorme cantidad de modulos, como gestion de proformas, clientes, productos, proveedores, calendario de actividades, etc"
+        "description": "Aplicación web desarrollada con Angular en el frontend con PrimeNG y Supabase como backend, que tiene una enorme cantidad de módulos, como gestión de proformas, clientes, productos, proveedores, calendario de actividades, etc."
       },
       "id_3": {
         "title": "Mr. Delivery",
@@ -98,28 +98,28 @@
         "description": "Tingo Comercio es una aplicación diseñada para simplificar la gestión de pedidos y el inventario de productos para negocios. Permite administrar pedidos pendientes, en preparación y entregados, además de habilitar y editar productos. También ofrece funciones avanzadas como historial de pedidos y estadísticas de ganancias semanales y mensuales."
       },
       "id_1": {
-        "title": "Tienda de Comida Rapida",
-        "description": "Una aplicacion web progresiva(PWA) accesible desde cualquier dispositivo, la pagina funciona como la parte cliente de una aplicacion de delivery, se agregan productos a un carrito del cual se pueden quitar o seguir agregando y muestra un total del costo antes de proceder a realizar el pago."
+        "title": "Tienda de Comida Rápida",
+        "description": "Una aplicación web progresiva (PWA) accesible desde cualquier dispositivo, la página funciona como la parte cliente de una aplicación de delivery, se agregan productos a un carrito del cual se pueden quitar o seguir agregando y muestra un total del costo antes de proceder a realizar el pago."
       }
     }
   },
   "experiencePage": {
-    "title": "EXPERIENCIA Y TITULOS",
+    "title": "EXPERIENCIA Y TÍTULOS",
     "timeline": {
       "labelPosition": "Cargo",
       "labelTitle": "Título",
       "labelCompany": "Empresa",
-      "labelCategory": "Categoria",
-      "labelInstitution": "Instituiccion",
+      "labelCategory": "Categoría",
+      "labelInstitution": "Institución",
       "labelReference": "Referencia",
       "labelProfessionalCourse": "Curso profesional",
       "labelDep": "Departamento",
-      "labelExtensionCourse": "Curso de extension",
+      "labelExtensionCourse": "Curso de extensión",
       "labelFunc": "Funciones",
       "labelPresent": "Actualidad",
       "cert": "Ver Certificado",
       "title1": "Plataformas de Marketing Digital & Social Media Business",
-      "title2": "Analisis de trafico para el descubrimiento de ataques informaticos con Wireshark",
+      "title2": "Análisis de tráfico para el descubrimiento de ataques informáticos con Wireshark",
       "title3": "Curso de Javascript",
       "title4": "Curso de Android con Kotlin",
       "job1": "Developer",
@@ -133,23 +133,23 @@
       "job2_4": "-Colaboración con otros equipos.",
       "job3": "Freelancer",
       "job3_1": "-Gestión de proyectos.",
-      "job3_2": "-Creacion y gestion de bases de datos.",
+      "job3_2": "-Creación y gestión de bases de datos.",
       "job3_3": "-Optimización en buscadores SEO.",
-      "job3_4": "-Creacion de aplicaciones web y movil.",
+      "job3_4": "-Creación de aplicaciones web y móvil.",
       "job4": "Full Stack Developer",
       "job4_1": "-Gestión de bases de datos.",
-      "job4_2": "-Desarrollo forntend y backend.",
-      "job4_3": "-Desarrollo de aplicacion movil.",
-      "job4_4": "-Automatizacion de procesos.",
+      "job4_2": "-Desarrollo frontend y backend.",
+      "job4_3": "-Desarrollo de aplicación móvil.",
+      "job4_4": "-Automatización de procesos.",
       "job5": "CTO",
       "job5_1": "-Desarrollo de MVPs y despliegue de productos.",
       "job5_2": "-Administración de bases de datos y servidores.",
       "job5_3": "-Integración de servicios externos y APIs.",
       "job5_4": "-Implementación de analíticas.",
       "job6": "Full Stack Developer",
-      "job6_1": "-Construcción y mantenimiento de APIs",
+      "job6_1": "-Construcción y mantenimiento de APIs.",
       "job6_2": "-Gestión y despliegue de contenedores.",
-      "job6_3": "-Automatización de procesos",
+      "job6_3": "-Automatización de procesos.",
       "job6_4": "-Estructuración de logs y monitoreo.",
       "job7": "Full Stack Developer",
       "job7_1": "-Desarrollo full stack de plataformas digitales.",
@@ -160,15 +160,15 @@
   },
   "footer": {
     "labelNavigation": {
-      "title": "NAVEGACION",
+      "title": "NAVEGACIÓN",
       "labelHome": "Inicio",
       "labelServices": "Servicios",
-      "labelAboutMe": "Sobre mi",
-      "labelPortifolio": "Proyetos",
+      "labelAboutMe": "Sobre mí",
+      "labelPortifolio": "Proyectos",
       "labelExperience": "Experiencia"
     },
     "labelHost": {
-      "title": "HOSPEDAGE"
+      "title": "HOSPEDAJE"
     }
   }
 }

@@ -11,6 +11,13 @@ export default function HeadTag(props) {
 			<meta name="apple-mobile-web-app-status-bar-style" content={theme.colors.branding} /> {/*<!-- iOS Safari -->*/}
 			<meta name="description" content={props.metaDescription} />
 			<meta name="keywords" content={props.keywords} />
+			<link rel="canonical" href="https://portfolio-matias-rejas.netlify.app/" />
+			<meta property="og:type" content="website" />
+			<meta property="og:url" content="https://portfolio-matias-rejas.netlify.app/" />
+			<meta property="og:title" content={`MR | ${props.title}`} />
+			<meta property="og:description" content={props.metaDescription} />
+			<meta property="og:image" content="https://portfolio-matias-rejas.netlify.app/img/user-photo.png" />
+			<meta name="twitter:card" content="summary" />
 			<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 			<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 			<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />

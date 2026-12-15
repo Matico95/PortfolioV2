@@ -315,7 +315,7 @@ let projects = [
 		title: language.portifolioPage.projects.id_13.title,
 		description: language.portifolioPage.projects.id_13.description,
 		liveDemoUrl: null,
-		image: "/img/13.png",
+		image: "/img/13.webp",
 		techs: [
 			<Tooltip toolTipText="React"><SiReact /></Tooltip>,
 			<Tooltip toolTipText="NestJS"><Nestjs /></Tooltip>,
@@ -329,7 +329,7 @@ let projects = [
 		title: language.portifolioPage.projects.id_12.title,
 		description: language.portifolioPage.projects.id_12.description,
 		liveDemoUrl: null,
-		image: "/img/12.png",
+		image: "/img/12.webp",
 		techs: [
 			<Tooltip toolTipText="React"><SiReact /></Tooltip>,
 			<Tooltip toolTipText="TypeScript"><Typescript /></Tooltip>,
@@ -343,13 +343,13 @@ let projects = [
 		title: language.portifolioPage.projects.id_11.title,
 		description: language.portifolioPage.projects.id_11.description,
 		liveDemoUrl: null,
-		image: "/img/11.png",
+		image: "/img/11.webp",
 		techs: [
 			<Tooltip toolTipText="Next.js"><Nextdotjs /></Tooltip>,
 			<Tooltip toolTipText="NestJS"><Nestjs /></Tooltip>,
 			<Tooltip toolTipText="TypeScript"><Typescript /></Tooltip>
 		],
-		sourceCodeLink: "https://sjdd.santacruz.gob.bo/",
+		sourceCodeLink: "https://salud.santacruz.gob.bo/",
 		typeProject: ["WEB", "*"]
 	},
 	{
@@ -357,13 +357,13 @@ let projects = [
 		title: language.portifolioPage.projects.id_10.title,
 		description: language.portifolioPage.projects.id_10.description,
 		liveDemoUrl: null,
-		image: "/img/10.png",
+		image: "/img/10.webp",
 		techs: [
 			<Tooltip toolTipText="N8N"><SiN8N /></Tooltip>,
 			<Tooltip toolTipText="React"><SiReact /></Tooltip>,
 			<Tooltip toolTipText="Supabase"><Supabase /></Tooltip>
 		],
-		sourceCodeLink: "https://app-comida-matias.netlify.app",
+		sourceCodeLink: null,
 		typeProject: ["WEB", "*"]
 	},
 	{
@@ -371,13 +371,13 @@ let projects = [
 		title: language.portifolioPage.projects.id_9.title,
 		description: language.portifolioPage.projects.id_9.description,
 		liveDemoUrl: null,
-		image: "/img/9.png",
+		image: "/img/9.webp",
 		techs: [
 			<Tooltip toolTipText="Nest"><Nestjs /></Tooltip>,
 			<Tooltip toolTipText="Swagger"><Swagger /></Tooltip>,
 			<Tooltip toolTipText="Typescript"><Typescript /></Tooltip>
 		],
-		sourceCodeLink: "https://app-comida-matias.netlify.app",
+		sourceCodeLink: null,
 		typeProject: ["WEB", "*"]
 	},
 	{
@@ -385,7 +385,7 @@ let projects = [
 		title: language.portifolioPage.projects.id_8.title,
 		description: language.portifolioPage.projects.id_8.description,
 		liveDemoUrl: null,
-		image: "/img/8.png",
+		image: "/img/8.webp",
 		techs: [
 			<Tooltip toolTipText="Flutter"><img src="/svg/flutterflow.svg" alt="Flutterflow" width={32} height={32} /></Tooltip>,
 			<Tooltip toolTipText="Firebase"><SiFirebase /></Tooltip>,
@@ -402,7 +402,7 @@ let projects = [
 		title: language.portifolioPage.projects.id_7.title,
 		description: language.portifolioPage.projects.id_7.description,
 		liveDemoUrl: null,
-		image: "/img/7.png",
+		image: "/img/7.webp",
 		techs: [
 			<Tooltip toolTipText="Flutterflow"><img src="/svg/flutterflow.svg" alt="Flutterflow" width={32} height={32} /></Tooltip>,
 			<Tooltip toolTipText="Firebase"><SiFirebase /></Tooltip>,
@@ -418,7 +418,7 @@ let projects = [
 		title: language.portifolioPage.projects.id_6.title,
 		description: language.portifolioPage.projects.id_6.description,
 		liveDemoUrl: null,
-		image: "/img/6.png",
+		image: "/img/6.webp",
 		techs: [
 			<Tooltip toolTipText="Flutterflow"><img src="/svg/flutterflow.svg" alt="Flutterflow" width={32} height={32} /></Tooltip>,
 			<Tooltip toolTipText="Firebase"><SiFirebase /></Tooltip>,
@@ -435,7 +435,7 @@ let projects = [
 		title: language.portifolioPage.projects.id_5.title,
 		description: language.portifolioPage.projects.id_5.description,
 		liveDemoUrl: null,
-		image: "/img/5.png",
+		image: "/img/5.webp",
 		techs: [
 			<Tooltip toolTipText="Flutterflow"><img src="/svg/flutterflow.svg" alt="Flutterflow" width={32} height={32} /></Tooltip>,
 			<Tooltip toolTipText="Supabase"><Supabase /></Tooltip>,
@@ -449,7 +449,7 @@ let projects = [
 		title: language.portifolioPage.projects.id_4.title,
 		description: language.portifolioPage.projects.id_4.description,
 		liveDemoUrl: null,
-		image: "/img/4.png",
+		image: "/img/4.webp",
 		techs: [
 			<Tooltip toolTipText="Angular"><Angular /></Tooltip>,
 			<Tooltip toolTipText="Supabase"><Supabase /></Tooltip>,
@@ -464,14 +464,14 @@ let projects = [
 		title: language.portifolioPage.projects.id_3.title,
 		description: language.portifolioPage.projects.id_3.description,
 		liveDemoUrl: null,
-		image: "/img/3.png",
+		image: "/img/3.webp",
 		techs: [
 			<Tooltip toolTipText="Flutter"><Flutter /></Tooltip>,
 			<Tooltip toolTipText="Laravel"><Laravel /></Tooltip>,
 			<Tooltip toolTipText="Node"><Node /></Tooltip>,
 			<Tooltip toolTipText="Git"><Git /></Tooltip>
 		],
-		sourceCodeLink: "https://play.google.com/store/apps/details?id=com.rldevelopers.delivery.mrdelivery",
+		sourceCodeLink: null,
 		typeProject: ["MOVIL", "*"]
 	},
 	{
@@ -479,14 +479,14 @@ let projects = [
 		title: language.portifolioPage.projects.id_2.title,
 		description: language.portifolioPage.projects.id_2.description,
 		liveDemoUrl: null,
-		image: "/img/2.png",
+		image: "/img/2.webp",
 		techs: [
 			<Tooltip toolTipText="Laravel"><Laravel /></Tooltip>,
 			<Tooltip toolTipText="Bootstrap"><Bootstrap /></Tooltip>,
 			<Tooltip toolTipText="React Expo"><Expo /></Tooltip>,
 			<Tooltip toolTipText="Git"><Git /></Tooltip>
 		],
-		sourceCodeLink: "https://play.google.com/store/apps/details?id=io.apphive.clientapps.tingo",
+		sourceCodeLink: null,
 		typeProject: ["MOVIL", "*"]
 	},
 	//{
@@ -561,7 +561,7 @@ let projects = [
 							<div className="title-body">
 								<BodyText>{project.description}</BodyText>
 								<br />
-								<img src={project.image} alt="MR" style={{
+								<img src={project.image} alt={project.title} loading="lazy" decoding="async" style={{
 									width: "100%",
 									maxWidth: "600px",
 									height: "auto",

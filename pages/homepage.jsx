@@ -169,9 +169,9 @@ export default function HomePage() {
 			<FloatNavigationBar />
 			<ScrollProgressBar color={theme.colors.branding} height={5} />
 			<Head
-				title="Portfólio de Matias Rejas"
-				metaDescription="Portafólio Web de Matias Rejas."
-				keywords="Matias Rejas, Matias, Rejas, Programacion, Portifólio, Dev, Programador, Developer"
+				title="Portafolio de Matias Rejas"
+				metaDescription="Portafolio de Matias Rejas, desarrollador full stack (React, Next.js, Node.js, NestJS) en Santa Cruz de la Sierra, Bolivia."
+				keywords="Matias Rejas, Matias, Rejas, Programación, Portafolio, Dev, Programador, Developer, Full Stack"
 			/>
 			<LandingPageContainer>
 				<TitleLandingContainer>
