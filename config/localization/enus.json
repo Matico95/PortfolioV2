@@ -59,7 +59,7 @@
       },
       "id_11": {
         "title": "Medical Appointments - Hospital San Juan de Dios",
-        "description": "Online appointment booking platform for Hospital San Juan de Dios (tertiary care), covering more than 34 specialties. Patients book their appointment in minutes using their referral sheet or their Form No. 4 transit document."
+        "description": "Online appointment booking platform for Hospital San Juan de Dios (tertiary care), covering more than 34 specialties. A telemedicine module was recently added for remote consultations, connected to tertiary-care hospitals so patients can be referred when their case requires it."
       },
       "id_10": {
         "title": "Interactive Email Campaign",

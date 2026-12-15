@@ -59,7 +59,7 @@
       },
       "id_11": {
         "title": "Fichas médicas - Hospital San Juan de Dios",
-        "description": "Plataforma de reserva en línea de fichas de atención para el Hospital San Juan de Dios (tercer nivel), con más de 34 especialidades disponibles. El paciente reserva su ficha en minutos con su hoja de referencia o su Formulario N°4 de tránsito."
+        "description": "Plataforma de reserva en línea de fichas de atención para el Hospital San Juan de Dios (tercer nivel), con más de 34 especialidades disponibles. Recientemente se integró un módulo de telemedicina para atender pacientes a distancia, conectado con los hospitales de tercer nivel para derivarlos cuando el caso lo requiere."
       },
       "id_10": {
         "title": "Campaña de emails interactivos",
